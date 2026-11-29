@@ -37,7 +37,9 @@ export async function backend<T>(
   const res = await fetch(`${backendUrl()}/api/${path.replace(/^\//, "")}`, {
     method: options.method ?? "GET",
     headers: {
-      "Content-Type": "application/json",
+      // Only with a body: the API refuses a JSON content type with nothing
+      // in it ("Body cannot be empty…"), as Start session's POST has.
+      ...(options.body === undefined ? {} : { "Content-Type": "application/json" }),
       ...(options.token ? { Authorization: `Bearer ${options.token}` } : {}),
     },
     body: options.body === undefined ? undefined : JSON.stringify(options.body),
