@@ -13,7 +13,7 @@ const STAGES: FlowStage[] = [
   },
   {
     title: "The work happens",
-    text: "People update their tasks when check-ins fall due, meet one-to-one and send each other 360° feedback.",
+    text: "People update their tasks when check-ins fall due, meet 1-on-1 and send each other 360° feedback.",
     actors: ["Employees", "Managers"],
   },
   {

@@ -1,13 +1,13 @@
 ---
 title: "Tasks"
-summary: "Give people and teams tasks with weights, track progress, and rate tasks in the appraisal."
+summary: "Give people and teams tasks with weights or target figures (KPIs), track progress, and rate tasks in the appraisal."
 section: "use"
 order: 1
-updated: "2026-11-26"
+updated: "2026-11-29"
 ---
 Tasks are what someone is expected to deliver in a cycle; other systems call them goals. They feed straight into the appraisal score, so start them on the first day of the cycle.
 
-Go to **Performance → Tasks**. The tabs are **Active**, **Incomplete**, **Completed**, **Overdue** and **Archived**.
+Go to **Performance → Tasks**. The tabs are **Active**, **Incomplete**, **Completed**, **Overdue** and **Archived**. A task is tracked by its progress as a percentage, or against a target figure, such as sales or cost per hire: a [KPI](#measure-a-task-against-a-target-kpis).
 
 ## Create a task
 
@@ -90,11 +90,60 @@ Choose **No cycle: set the dates** under **Review cycle** to give a task its own
 - **Managers:** for anyone below them in the reporting line. A team task needs everyone in the team to report to them.
 - **Employees:** for themselves. Their task waits in **Approvals** for their line manager (or HR) to approve. Rejecting one needs a reason.
 
+## Measure a task against a target (KPIs)
+
+Under **How it's measured**, set **Measured by** to **A target figure (KPI)**. The **New KPI** button on the KPIs page opens the form with this chosen.
+
+<Screen
+  label="The How it's measured card of the task form: measured by a target figure, an amount in naira where higher is better, starting at 0 with a target of 10,000,000."
+  path={["Performance", "Tasks"]}
+  title="New task"
+>
+  <Card title="How it’s measured">
+    <Stack gap={12}>
+      <Field label="Measured by" hint="Check-ins log the figure so far, such as sales to date. Progress follows from it.">
+        <Select value="A target figure (KPI)" />
+      </Field>
+      <Columns template="1fr 1fr">
+        <Field label="Unit" required mark={1}>
+          <Select value="Amount (₦)" />
+        </Field>
+        <Field label="Better is" required mark={2}>
+          <Select value="Higher, such as sales" />
+        </Field>
+        <Field label="Starting value" mark={3} hint="₦0">
+          <Input value="0" />
+        </Field>
+        <Field label="Target" required hint="₦10,000,000">
+          <Input value="10000000" />
+        </Field>
+      </Columns>
+    </Stack>
+  </Card>
+</Screen>
+
+| | Field | What to know |
+| --- | --- | --- |
+| 1 | Unit | **Amount (₦)**, **Percentage** or **Number**. |
+| 2 | Better is | **Higher**, such as sales, or **Lower**, such as cost per hire or days to fill a role. The target has to be on the better side of the starting value. |
+| 3 | Starting value | Where the figure stands today. Leave it empty for 0. |
+
+- **Check-ins log the figure so far** instead of a percentage, and it can go down as well as up, after a refund for example. Progress is how far the figure has moved from the starting value to the target.
+- **The task completes when the figure reaches the target.** After that a better figure can still be logged, to show by how much the target was beaten, but not a worse one.
+- **Each KPI is on track, at risk or off track,** by comparing how far it has come with how much of the task's time has gone. It's on track within 10 points of that, at risk within 25, and off track beyond. It shows **Achieved** at the target.
+- **Once a KPI is active, only the manager or HR can change its measure.** The owner can still change it while it's a draft or waiting for approval.
+
+### The KPIs page
+
+**Performance → KPIs** lists the KPIs in a review cycle with the figure so far, how far to target and the status. Filter by **On track**, **At risk**, **Off track** or **Achieved**, and choose the cycle. HR sees everyone; managers see the people below them; **Mine** shows your own. Employees find theirs under **Performance → My KPIs**, with a **My team** view if people report to them.
+
 ## Progress, check-ins and comments
 
-Owners add progress updates (a percentage and an optional note), comments and attachments. When a check-in falls due under your [task policies](/performance/setup/task-policies-and-feedback), CentaHR emails the owner a reminder.
+Owners add progress updates (a percentage, or for a KPI the figure so far, and an optional note), comments and attachments. The button is **Add progress**, or **Log figure** on a KPI. When a check-in falls due under your [task policies](/performance/setup/task-policies-and-feedback), CentaHR emails the owner a reminder.
 
 A completed task can't be edited. A task with any activity can't be deleted, only archived.
+
+Colleagues and managers can give feedback on a task from its page, and the owner can ask up to three people for theirs. See [feedback on a task](/performance/use/feedback#feedback-on-a-task).
 
 ## How tasks are scored in the appraisal
 
@@ -119,6 +168,7 @@ If the template includes Tasks, the appraisal lists the person's **active** and 
   </Card>
 </Screen>
 
+- **A KPI's progress is how far it is to its target**, up to 100%.
 - **Each star is worth 20 points**, so 4 stars counts as 80 out of 100.
 - **The suggested score is the weighted average** of the rated tasks. If no rated task has a weight, each counts the same.
 - **A shared task gets two ratings:** **Team result**, one rating for everyone on the team, and **Their contribution**, for this person alone. Your **Team result share** ([step 1](/performance/setup/general-settings)) decides the blend. At the default 50%, 4 stars for the team and 5 for their contribution scores 90.
