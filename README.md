@@ -24,6 +24,19 @@ npm run typecheck
 | `src/components/Screen/` | The drawings of CentaHR screens used in articles |
 | `src/app/` | The pages |
 
+## Support access (`/admin`)
+
+CentaHR staff sign in at `/admin/login` with their platform account (the same one as the ops console). There they ask a company's HR manager (or super admin) for access with a reason; once they approve from the email, **Start session** opens the dashboard as them for 30 minutes at a time, for up to 3 days. The backend holds the rules (`backend/src/modules/support-access`).
+
+It needs two settings on the server:
+
+| Variable | What it is |
+| --- | --- |
+| `BACKEND_URL` | The API, as this app's server reaches it, without `/api` (on Railway, `http://web.railway.internal:8000`) |
+| `DASHBOARD_URL` | Where sessions open, e.g. `https://app.centahr.com` |
+
+The rest of the site is unchanged and needs neither.
+
 ## Add an article
 
 Create `content/articles/<collection>/<name>.mdx`:
