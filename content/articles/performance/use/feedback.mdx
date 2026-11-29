@@ -1,9 +1,9 @@
 ---
 title: "360° feedback"
-summary: "How people give 360° feedback, who can see it, and how it reaches the appraisal."
+summary: "How people give 360° feedback and quick feedback on tasks, ask for it, who can see it, and how it reaches the appraisal."
 section: "use"
 order: 4
-updated: "2026-11-26"
+updated: "2026-11-29"
 ---
 360° feedback can be sent at any time, outside the appraisal: about yourself, to a colleague, to your manager, or by a manager to someone they manage. Which kinds people can send is set in [feedback settings](/performance/setup/task-policies-and-feedback#feedback-settings).
 
@@ -48,6 +48,42 @@ updated: "2026-11-26"
     <Button>Send feedback</Button>
   </div>
 </Screen>
+
+## Feedback on a task
+
+Feedback doesn't have to wait for a form. Every task has a **Feedback** card, on the web and in the app, for a quick message about that piece of work.
+
+- **Give feedback:** anyone other than the owner clicks **Give feedback** on the task, chooses **Praise** or **To work on**, writes it, and chooses who sees it: **the person and their manager**, or **only the person**.
+- **Ask for feedback:** the owner clicks **Ask for feedback** and chooses up to three colleagues, with an optional message. Each gets a notification and can answer or decline from the task. The owner sees who they asked and whether they've answered.
+- **Requests waiting on you** also show at the top of the Feedback page, with **Give feedback** and **Decline**.
+- **When someone finishes a task,** their line manager gets a notification: “Ada finished ‘Q4 sales’. Give them feedback?”. It opens the task.
+
+<Screen
+  label="The Feedback for Sani Yusuf dialog on a task: To work on chosen, the message, who sees it set to Sani and their manager, and Send feedback."
+  bare
+>
+  <Dialog
+    title="Feedback for Sani Yusuf"
+    footer={<><Button variant="outline">Cancel</Button><Button>Send feedback</Button></>}
+  >
+    <Stack gap={12}>
+      <Segmented items={["Praise", "To work on"]} active="To work on" />
+      <Field label="Your feedback">
+        <Input tall value="Log fuel at each stop, so the monthly count matches." />
+      </Field>
+      <Field label="Who sees it">
+        <Select value="Sani and their manager" />
+      </Field>
+      <Row label="Send anonymously" hint="Your name won’t be shown with it.">
+        <Toggle />
+      </Row>
+    </Stack>
+  </Dialog>
+</Screen>
+
+The same [feedback settings](/performance/setup/task-policies-and-feedback#feedback-settings) apply. CentaHR works out the kind from how the two people are related: a line manager to someone in their line is **Manager → Employee**, someone to their own line manager is **Employee → Manager**, and anyone else is **Peer**. Anyone with people reporting to them counts as a manager for their own people, whatever their role. HR sees all feedback on tasks.
+
+Quick feedback also appears in the feedback lists, with **Praise** or **To work on** and the task it's about.
 
 ## Who can see it
 
