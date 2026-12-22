@@ -1,8 +1,8 @@
 import type { ReactNode } from "react";
-import Image from "next/image";
 import Link from "next/link";
 
 import { BrandRing } from "@/components/BrandRing";
+import { CentaLogo } from "@/components/CentaLogo";
 import { APP_LOGIN_URL } from "@/lib/site";
 
 /**
@@ -17,14 +17,7 @@ export function SiteHeader({ children, ring = false }: { children?: ReactNode; r
       ) : null}
       <div className="relative mx-auto flex max-w-[1180px] items-center justify-between gap-4 px-5 pt-5 sm:px-8">
         <Link href="/" className="flex items-center gap-3 rounded-lg">
-          <Image
-            src="/img/centa-logo.png"
-            alt="CentaHR"
-            width={97}
-            height={30}
-            priority
-            className="h-[30px] w-auto"
-          />
+          <CentaLogo className="h-5 w-auto text-cream" />
           <span className="border-l border-white/15 pl-3 font-display text-[17px] font-semibold tracking-[-0.01em] text-cream">
             Help centre
           </span>
