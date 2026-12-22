@@ -35,8 +35,9 @@
 }
 
 .railMark {
-  width: 26px;
-  height: 26px;
+  width: 42px;
+  height: auto;
+  color: #ffffff;
   margin-bottom: 6px;
 }
 
@@ -983,9 +984,10 @@
 }
 
 .navPanelMark {
-  width: 26px;
-  height: 26px;
-  margin: 0 0 4px 6px;
+  width: 84px;
+  height: auto;
+  margin: 4px 0 8px 6px;
+  color: #ffffff;
 }
 
 .navGroup {
@@ -1037,11 +1039,9 @@
 }
 
 .authBrand {
+  width: 100px;
+  height: auto;
   color: #fbf7ef;
-  font-family: var(--font-display);
-  font-size: 22px;
-  font-weight: 600;
-  letter-spacing: -0.02em;
 }
 
 .authMain {

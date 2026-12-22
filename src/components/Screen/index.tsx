@@ -2,6 +2,7 @@ import type { CSSProperties, ReactNode } from "react";
 import clsx from "clsx";
 
 import { BrandRing } from "../BrandRing";
+import { CentaLogo } from "../CentaLogo";
 import {
   CalendarIcon,
   CheckIcon,
@@ -87,7 +88,7 @@ const RAIL_ICONS = [GridIcon, InboxIcon, UsersIcon, TargetIcon, ClockIcon, Calen
 function Rail() {
   return (
     <div className={styles.rail}>
-      <BrandRing className={styles.railMark} />
+      <CentaLogo className={styles.railMark} />
       {RAIL_ICONS.map((Icon, i) => (
         <span key={i} className={clsx(styles.railItem, i === 3 && styles.railActive)}>
           <Icon size={16} />
@@ -607,7 +608,7 @@ export function NavPanel({
 }) {
   return (
     <div className={styles.navPanel}>
-      <BrandRing className={styles.navPanelMark} />
+      <CentaLogo className={styles.navPanelMark} />
       {groups.map((group, i) => (
         <div key={group.label ?? i} className={styles.navGroup}>
           {group.label ? <span className={styles.navGroupLabel}>{group.label}</span> : null}
@@ -642,7 +643,7 @@ export function AuthScreen({
         <div className={styles.auth}>
           <div className={styles.authAside}>
             <BrandRing className={styles.authRing} />
-            <span className={styles.authBrand}>Centa</span>
+            <CentaLogo className={styles.authBrand} />
           </div>
           <div className={styles.authMain}>
             <div className={styles.authTitle}>{title}</div>

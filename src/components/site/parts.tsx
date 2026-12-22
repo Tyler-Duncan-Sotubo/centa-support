@@ -1,6 +1,7 @@
 import Link from "next/link";
 
 import { BrandRing } from "@/components/BrandRing";
+import { CentaLogo } from "@/components/CentaLogo";
 import {
   CalendarIcon,
   ChevronRightIcon,
@@ -82,8 +83,8 @@ export function SiteFooter() {
     <footer className="border-t border-line-soft bg-white">
       <div className="mx-auto flex max-w-[1180px] flex-wrap items-center justify-between gap-x-8 gap-y-4 px-5 py-8 sm:px-8">
         <div className="flex items-center gap-3">
-          <BrandRing size={28} />
-          <span className="text-[14px] text-ink-3">© {new Date().getFullYear()} CentaHR</span>
+          <CentaLogo className="h-4 w-auto text-ink" />
+          <span className="text-[14px] text-ink-3">© {new Date().getFullYear()}</span>
         </div>
         <nav aria-label="Footer" className="flex flex-wrap gap-x-6 gap-y-2 text-[14.5px] font-semibold">
           <Link href="/contact" className="text-ink-2 hover:text-primary">
