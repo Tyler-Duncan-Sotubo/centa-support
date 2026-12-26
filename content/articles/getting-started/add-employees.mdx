@@ -1,25 +1,27 @@
 ---
 title: "Add your employees"
-summary: "Add people one at a time, upload a spreadsheet, or invite new joiners to fill in their own details."
+summary: "Add one person, or your whole staff list. All you need is a name, an email and a start date."
 section: "admins"
 order: 2
-updated: "2026-11-26"
+updated: "2026-12-26"
+video: "add-your-employees"
 ---
-There are three ways to add people. Each one emails the person an invitation to set their password and sign in.
+You don't need everything about a person to add them. Their name, work email and start date are enough, and the rest can wait. Each person gets an email inviting them to set a password and sign in.
 
 | Way | Use it for | Where |
 | --- | --- | --- |
-| Add employee | One person at a time, with all their details | **Staff → Employees → Add employee** |
-| Upload employees | Many existing staff at once, from a CSV file | **Staff → Employees → Upload employees** |
-| Onboarding invite | New joiners, who fill in their own details | **Staff → Onboarding → Send onboarding invite** |
+| **Add employee** | One person | **People → Employees → Add employee** |
+| **Upload employees** | Your staff list, from the spreadsheet you already have | **People → Employees → Upload employees** |
+| **Add new hire** | Someone about to start, who gets a checklist and fills in their own details | **People → Onboarding → Add new hire** |
 
 <Screen
-  label="The Employees page with buttons to export, upload employees and add an employee, and the list of employees."
-  path={["Staff", "Employees"]}
+  label="The Employees page with buttons to export, upload employees and add an employee, a Missing details tab, and the list of employees."
+  path={["People", "Employees"]}
   title="Employees"
   actions={<><Button variant="outline">Export</Button><Button variant="outline" mark={2}>Upload employees</Button><Button mark={1}>Add employee</Button></>}
   caption="Names are examples."
 >
+  <Tabs items={[{ label: "All", active: true }, { label: "Active" }, { label: "Probation" }, { label: "Missing details (2)" }, { label: "Former" }]} />
   <Card>
     <Table
       columns="1.6fr 0.7fr 1.2fr 0.8fr"
@@ -33,34 +35,30 @@ There are three ways to add people. Each one emails the person an invitation to 
   </Card>
 </Screen>
 
-## 1. Add one person
+## Add one person
 
-1. On **Staff → Employees**, click **Add employee**.
-2. Fill in their details: basic information, their work (job role, department and location), personal information, pay, and any dependents.
-3. Click **Submit**. They get an email titled “Invitation to Join” followed by your company's name and their role.
-4. Give them a line manager: on their profile's **Employment** tab, click **Change Manager**.
+1. On **People → Employees**, click **Add employee**.
+2. Under **Who's joining**, type their first name, last name and **Work email**, and pick their **Start date**. Check the email, because that's where their invite goes.
+3. If they're new, switch on **Send onboarding tasks**. They get a checklist, and fill in their own personal and bank details.
+4. Add their work and pay details now if you have them. Everything there is optional.
+5. Click **Add employee**.
 
-Every field is explained in [add and import employees](/staff/people/add-and-import).
+Each field is explained in [add and import employees](/staff/people/add-and-import).
 
-## 2. Upload many at once
+## Upload your staff list
 
-1. On **Staff → Employees**, click **Upload employees**.
-2. Click **Download Example** and fill it in, one person per row.
-3. Drag the file in, or click to choose it, and click **Add**.
+1. On **People → Employees**, click **Upload employees**, and choose your file. Excel and CSV both work, with up to 600 people.
+2. Say what each column is. We've guessed for you, so you're mostly checking.
+3. Look through the list, fix anything marked, and add everyone at once.
 
-Each person in the file is added and gets an invitation email. See [getting the file right](/staff/people/add-and-import#getting-the-file-right) before you upload.
+Nothing is saved until the last step. See [uploading a list](/staff/people/add-and-import#upload-many-people).
 
-## 3. Invite a new joiner
+## See what's missing
 
-For someone starting soon, send an onboarding invite instead. They fill in their own details through your onboarding steps before their first day.
-
-1. Go to **Staff → Onboarding** and fill in **Send onboarding invite**.
-2. Click **Send invite**.
-
-They'll see your onboarding steps when they first sign in. See [complete your onboarding](/getting-started/complete-onboarding).
+On **People → Employees**, open **Missing details**. It shows who still needs a salary, a bank account, a job role and so on. Click what's missing and fill it in. Payroll can't pay someone without a salary, so clear this before your first pay run.
 
 ## Before people sign in
 
 - **Set each person's location and line manager.** Clocking in and approvals depend on them.
-- **Check the email addresses.** Invitations go to the address you entered.
+- **Check the email addresses.** A typo means the invite went nowhere.
 - **Tell people to expect the email,** from noreply@centahr.com. See [didn't get an email](/troubleshooting/emails-not-arriving) if it doesn't arrive.

@@ -4,13 +4,13 @@ navTitle: "Employee list"
 summary: "Everyone you employ, by status, the people who've left, and exporting the list."
 section: "people"
 order: 1
-updated: "2026-11-26"
+updated: "2026-12-26"
 ---
-Go to **Staff → Employees**. The cards at the top show your **Total employees**, **Monthly salary** and **Total deductions**.
+Go to **People → Employees**. The cards at the top show your **Total employees**, **Monthly salary** and **Total deductions**.
 
 <Screen
   label="The Employees page: totals for employees, monthly salary and deductions, tabs by status, and the list of employees with their ID, role, status and monthly pay."
-  path={["Staff", "Employees"]}
+  path={["People", "Employees"]}
   title="Employees"
   actions={<><Button variant="outline">Export</Button><Button variant="outline">Upload employees</Button><Button>Add employee</Button></>}
   caption="Names and figures are examples."
@@ -38,7 +38,7 @@ Search by name, email or employee ID. Click someone, or **View profile** in thei
 
 ## Statuses
 
-**All** lists everyone still employed. Then there's a tab for each status in use, and **Former** for people who've left.
+**All** lists everyone still employed. Then there's a tab for each status in use, **Missing details** for people whose record has gaps, and **Former** for people who've left.
 
 | Status | What it means |
 | --- | --- |
@@ -47,7 +47,11 @@ Search by name, email or employee ID. Click someone, or **View profile** in thei
 | On Leave | Away for a long stretch, such as maternity leave |
 | Resigned, Terminated, Inactive | Left the company. They're under **Former**, and can no longer sign in. |
 
-People you've invited through onboarding join this list once they've completed their onboarding steps. Until then, follow them on [Staff → Onboarding](/staff/lifecycle/onboard-a-new-joiner).
+New starters with onboarding tasks are marked **Onboarding** until they've finished. Follow them on [People → Onboarding](/staff/lifecycle/onboard-a-new-joiner).
+
+## Missing details
+
+This tab shows who still needs a salary, bank account, job role, TIN or anything else payroll and HR rely on. Click what's missing to go straight to where you fill it in. When nobody has a gap, the tab goes away.
 
 ## Probation
 
