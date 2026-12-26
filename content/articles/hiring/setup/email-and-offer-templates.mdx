@@ -1,0 +1,51 @@
+---
+title: "Set up emails and offer letters"
+navTitle: "Emails and offer letters"
+summary: "Write your candidate emails and your offer letter once, and use them for every job."
+section: "setup"
+order: 2
+updated: "2026-12-26"
+video: "send-an-offer-and-get-it-signed"
+---
+Both are in **Hiring settings**, at the foot of the **Hiring** menu. Ready-made ones are there to start from.
+
+## Your offer letter
+
+1. Open **Offer templates**.
+2. Under **Ready-made templates**, find one close to yours, open its menu and choose **Copy to company**. Or click **New template** to write your own.
+3. Open your copy with **Edit**, and change the words.
+4. Where a detail changes from person to person, use **Insert Variable** rather than typing it. The candidate's name, the job title and the salary then fill themselves in.
+5. Check it on the **Preview** tab, and click **Save changes**.
+
+<Screen
+  label="An offer letter being edited: the letter's text with gaps for the candidate's name, the job title and the salary, and an Insert Variable list."
+  path={["Hiring", "Hiring settings", "Offer templates"]}
+  title="Edit offer letter template"
+  actions={<><Button variant="outline">Cancel</Button><Button>Save changes</Button></>}
+>
+  <Tabs items={[{ label: "Edit", active: true }, { label: "Preview" }, { label: "Raw HTML" }]} />
+  <Card>
+    <Stack>
+      <Field label="Template name"><Input value="Shop staff offer" /></Field>
+      <Field label="Body"><Input tall value="Dear {{candidateName}}, we'd love you to join us as {{jobTitle}}…" /></Field>
+      <Field label="Insert Variable"><Select placeholder="Choose variable" /></Field>
+    </Stack>
+  </Card>
+</Screen>
+
+Leave the start date and anything else you decide each time as a gap. You're asked to fill it in when you [make the offer](/hiring/use/send-an-offer).
+
+<Callout type="note" title="Have it checked once">
+  An offer letter is the start of a contract. Ask whoever handles your employment matters to read your template before you use it.
+</Callout>
+
+## Emails to candidates
+
+Open **Email templates** to see the ready-made ones. **Copy to company** gives you your own version, and **New template** starts from nothing: a name, a subject and the message.
+
+To write to one candidate, use the **Messages** tab on their page. See [candidates and the talent pool](/hiring/use/candidates#write-to-someone).
+
+## Next
+
+- [Post a job](/hiring/use/post-a-job)
+- [Send an offer](/hiring/use/send-an-offer)

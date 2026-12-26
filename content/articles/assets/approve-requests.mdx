@@ -1,0 +1,47 @@
+---
+title: "Approve asset requests"
+summary: "Choose who says yes, and decide on what people ask for."
+section: "use"
+order: 2
+updated: "2026-12-26"
+video: "assets-who-has-what"
+---
+Anyone can ask for equipment they need. You choose who decides.
+
+## Choose who approves
+
+1. Open **People settings**, the link at the foot of the **People** menu.
+2. Go to **Asset approvals**.
+3. Choose who approves, and save.
+
+If a step has nobody who can decide, it goes to HR. See [roles and access](/getting-started/roles-and-access#approvals).
+
+## Decide on a request
+
+A request reaches whoever's turn it is in **Approvals**. HR can also see every request under **People → Requests**.
+
+1. Open the request's menu and choose **Review**.
+2. Look at what they want, why, and how urgent it is: **Normal**, **High** or **Critical**.
+3. Approve it, or reject it and say why. They see your reason.
+
+<Screen
+  label="Asset requests: a monitor for design work, marked High, and an office chair, marked Normal, both waiting."
+  path={["People", "Requests"]}
+  title="Asset requests"
+  caption="Names are examples."
+>
+  <Card>
+    <Table
+      columns="1.2fr 0.8fr 1.4fr 0.8fr 0.9fr 0.3fr"
+      head={["Employee", "Asset type", "Purpose", "Urgency", "Status", ""]}
+      rows={[
+        [<Person name="Bola Ahmed" />, "Monitor", "Design work", "High", <Badge tone="warning">Pending</Badge>, <More />],
+        [<Person name="Adaeze Okafor" />, "Furniture", "Chair for the new desk", "Normal", <Badge tone="warning">Pending</Badge>, <More />],
+      ]}
+    />
+  </Card>
+</Screen>
+
+## After you say yes
+
+Approving a request doesn't hand anything over. Go to **People → Assets management**, find one that's **Available**, and [assign it](/assets/track-equipment#lend-it-to-someone). If you need to buy one, add it when it arrives.

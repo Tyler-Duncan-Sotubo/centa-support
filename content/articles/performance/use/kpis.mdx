@@ -1,0 +1,64 @@
+---
+title: "KPIs"
+summary: "Set a target figure, such as sales or cost per hire, and see how close everyone is."
+section: "use"
+order: 3
+updated: "2026-12-26"
+video: "objectives-and-tasks"
+---
+A KPI is a task that's measured with a number: sales, visits, days to fill a job. It works like any other [task](/performance/use/tasks), but people log the figure so far, and the progress works itself out.
+
+## Make one
+
+1. Open **Growth → KPIs** and click **New KPI**. The task form opens with **A target figure (KPI)** already chosen.
+2. Give it a title, such as Sell ₦2 million at the Ibadan shop.
+3. Choose the **Unit**, and which way is better: **Higher, such as sales** or **Lower, such as cost per hire**.
+4. Put in the **Target**. If you're not starting from nought, put in the **Starting value** too.
+5. Choose who owns it: one person or a team.
+6. Pick the **Review cycle** and, if it supports one, the **Objective**.
+7. Click **Create task**.
+
+<Screen
+  label="The KPIs page: three people's KPIs with their figure so far, target, status and due date."
+  path={["Growth", "KPIs"]}
+  title="KPIs"
+  actions={<Button>New KPI</Button>}
+  caption="Names and figures are examples."
+>
+  <Inline><Segmented items={["My team", "Everyone I can see"]} active="My team" /></Inline>
+  <Card>
+    <Table
+      columns="1.2fr 1.5fr 1.4fr 0.8fr"
+      head={["Person", "KPI", "Figure so far", "Due"]}
+      rows={[
+        [<Person name="Bola Ahmed" />, "Sales at the Ibadan shop", <Stack gap={4}><span>₦1.4m of ₦2m</span><Progress value={70} /></Stack>, "30 June"],
+        [<Person name="Chinedu Eze" />, "New customers", <Stack gap={4}><span>18 of 40</span><Progress value={45} /></Stack>, "30 June"],
+        [<Person name="Tunde Bakare" />, "Cost per hire", <Stack gap={4}><span>₦52,000, aiming for ₦40,000</span><Progress value={60} /></Stack>, "30 June"],
+      ]}
+    />
+  </Card>
+</Screen>
+
+## Keep it up to date
+
+Whoever owns it opens the KPI, clicks **Update progress** and puts in the figure so far. It's quickest from the phone. Put in the total to date, not just what's new since last time.
+
+## See everyone's
+
+- **Staff** see their own under **My KPIs**, on the website and in the app.
+- **Managers** choose **My team** or **Everyone I can see**.
+- **HR and admins** see the whole company.
+
+Use **Review cycle** to look back at an earlier one.
+
+## In a review
+
+KPIs are rated with the rest of someone's tasks, and the figure they reached is right there. See [tasks](/performance/use/tasks).
+
+<Callout type="tip" title="Two or three each">
+  When someone has ten KPIs, they have none. Pick the numbers that would worry you if they went the wrong way.
+</Callout>
+
+## Nothing shows?
+
+KPIs belong to a review cycle. If there isn't one yet, [create it first](/performance/setup/first-cycle).

@@ -10,6 +10,10 @@
         "title": "For employees"
       },
       {
+        "id": "managers",
+        "title": "For managers"
+      },
+      {
         "id": "admins",
         "title": "For HR admins"
       }
@@ -17,7 +21,7 @@
   },
   {
     "slug": "staff",
-    "title": "Staff",
+    "title": "People",
     "description": "Employee records, onboarding, offboarding, teams and your organisation",
     "icon": "users",
     "sections": [
@@ -40,10 +44,10 @@
     ]
   },
   {
-    "slug": "performance",
-    "title": "Performance",
-    "description": "Appraisals, tasks, objectives, 1-on-1s and 360° feedback",
-    "icon": "target",
+    "slug": "hiring",
+    "title": "Hiring",
+    "description": "Jobs, candidates, interviews and offers",
+    "icon": "briefcase",
     "sections": [
       {
         "id": "start",
@@ -51,19 +55,11 @@
       },
       {
         "id": "setup",
-        "title": "Set up Performance"
+        "title": "Set up Hiring"
       },
       {
         "id": "use",
         "title": "Day to day"
-      },
-      {
-        "id": "rollout",
-        "title": "Roll it out"
-      },
-      {
-        "id": "reference",
-        "title": "Reference"
       }
     ]
   },
@@ -118,7 +114,7 @@
   {
     "slug": "payroll",
     "title": "Payroll",
-    "description": "Pay runs, payslips, deductions, remittances and salary advances",
+    "description": "Pay runs, payslips, remittances, salary advances and claims",
     "icon": "wallet",
     "sections": [
       {
@@ -132,6 +128,102 @@
       {
         "id": "use",
         "title": "Run payroll"
+      },
+      {
+        "id": "employees",
+        "title": "For employees"
+      }
+    ]
+  },
+  {
+    "slug": "performance",
+    "title": "Performance",
+    "description": "Growth in the menu: appraisals, tasks, objectives, 1-on-1s and 360° feedback",
+    "icon": "target",
+    "sections": [
+      {
+        "id": "start",
+        "title": "Start here"
+      },
+      {
+        "id": "setup",
+        "title": "Set up Performance"
+      },
+      {
+        "id": "use",
+        "title": "Day to day"
+      },
+      {
+        "id": "rollout",
+        "title": "Roll it out"
+      },
+      {
+        "id": "reference",
+        "title": "Reference"
+      }
+    ]
+  },
+  {
+    "slug": "learning",
+    "title": "Learning",
+    "description": "Ready-made courses, your own rules in them, and who has finished",
+    "icon": "book",
+    "sections": [
+      {
+        "id": "start",
+        "title": "Start here"
+      },
+      {
+        "id": "use",
+        "title": "Day to day"
+      },
+      {
+        "id": "employees",
+        "title": "For employees"
+      }
+    ]
+  },
+  {
+    "slug": "culture",
+    "title": "Culture and chat",
+    "description": "The company feed, shoutouts, celebrations and messages",
+    "icon": "chat",
+    "sections": [
+      {
+        "id": "use",
+        "title": "Day to day"
+      },
+      {
+        "id": "setup",
+        "title": "For HR admins"
+      }
+    ]
+  },
+  {
+    "slug": "assets",
+    "title": "Assets",
+    "description": "Laptops, phones and equipment: who has what",
+    "icon": "laptop",
+    "sections": [
+      {
+        "id": "use",
+        "title": "For HR admins"
+      },
+      {
+        "id": "employees",
+        "title": "For employees"
+      }
+    ]
+  },
+  {
+    "slug": "benefits",
+    "title": "Benefits",
+    "description": "Health cover, wellness and other perks",
+    "icon": "gift",
+    "sections": [
+      {
+        "id": "use",
+        "title": "For HR admins"
       },
       {
         "id": "employees",
