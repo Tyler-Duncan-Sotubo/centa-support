@@ -1,0 +1,346 @@
+{
+  "set-up-your-company": {
+    "number": 1,
+    "name": "Set up your company",
+    "title": "How to set up your company in CentaHR",
+    "about": "Your company details, offices, departments and job roles, in the order that saves you time.",
+    "seconds": 57,
+    "made": "2026-12-26"
+  },
+  "add-your-employees": {
+    "number": 2,
+    "name": "Add your employees",
+    "title": "How to add your employees in CentaHR",
+    "about": "Add one person, or your whole staff list. All you need is a name, an email and a start date.",
+    "seconds": 89,
+    "made": "2026-12-26"
+  },
+  "upload-staff-from-your-own-spreadsheet": {
+    "number": 3,
+    "name": "Upload staff from your own spreadsheet",
+    "title": "How to upload your staff list to CentaHR",
+    "about": "Bring in your whole team from the spreadsheet you already have. No template needed.",
+    "seconds": 68,
+    "made": "2026-12-26"
+  },
+  "decide-who-can-see-and-do-what": {
+    "number": 4,
+    "name": "Decide who can see and do what",
+    "title": "Roles, approvals and sign-in in CentaHR",
+    "about": "Give people the right role, choose who approves when there's no manager, and keep sign-in safe.",
+    "seconds": 70,
+    "made": "2026-12-26"
+  },
+  "get-your-team-on-the-phone-app": {
+    "number": 5,
+    "name": "Get your team on the phone app",
+    "title": "Get your team on the CentaHR app",
+    "about": "Three steps for each person: accept the invite, download the app, and sign in.",
+    "seconds": 57,
+    "made": "2026-12-26"
+  },
+  "bring-in-a-new-joiner": {
+    "number": 6,
+    "name": "Bring in a new joiner",
+    "title": "Onboard a new starter in CentaHR",
+    "about": "Send their tasks before day one, and see what's still to do.",
+    "seconds": 64,
+    "made": "2026-12-26"
+  },
+  "departments-job-roles-and-teams": {
+    "number": 7,
+    "name": "Departments, job roles and teams",
+    "title": "Departments, job roles and teams in CentaHR",
+    "about": "How your company is put together, and how to keep the org chart right.",
+    "seconds": 56,
+    "made": "2026-12-26"
+  },
+  "when-someone-leaves": {
+    "number": 8,
+    "name": "When someone leaves",
+    "title": "Offboard someone in CentaHR",
+    "about": "From the day you know, to the day after their last day.",
+    "seconds": 59,
+    "made": "2026-12-26"
+  },
+  "offices-and-where-people-can-clock-in": {
+    "number": 9,
+    "name": "Offices, and where people can clock in",
+    "title": "Set where your staff can clock in",
+    "about": "Pin your offices on the map, and give someone a second place to work.",
+    "seconds": 60,
+    "made": "2026-12-26"
+  },
+  "shifts-and-rotas": {
+    "number": 10,
+    "name": "Shifts and rotas",
+    "title": "Plan shifts and rotas in CentaHR",
+    "about": "Make a shift, put people on it, and see the week at a glance.",
+    "seconds": 53,
+    "made": "2026-12-26"
+  },
+  "timesheets-and-corrections": {
+    "number": 11,
+    "name": "Timesheets and corrections",
+    "title": "Timesheets and corrections in CentaHR",
+    "about": "See who's in, who's late, and fix a day that's wrong.",
+    "seconds": 48,
+    "made": "2026-12-26"
+  },
+  "leave-types-and-policies": {
+    "number": 12,
+    "name": "Leave types and policies",
+    "title": "Set up leave types and policies in CentaHR",
+    "about": "Say what leave you offer, how much, and who can take it.",
+    "seconds": 62,
+    "made": "2026-12-26"
+  },
+  "approve-leave-and-see-whos-off": {
+    "number": 13,
+    "name": "Approve leave and see who's off",
+    "title": "Approve leave in CentaHR",
+    "about": "Say yes or no in a tap, and never double-book a team again.",
+    "seconds": 53,
+    "made": "2026-12-26"
+  },
+  "payroll-settings": {
+    "number": 14,
+    "name": "Payroll settings",
+    "title": "Set up payroll in CentaHR",
+    "about": "Taxes, salary structure and who signs off, before your first pay run.",
+    "seconds": 67,
+    "made": "2026-12-26"
+  },
+  "pay-schedules-and-pay-groups": {
+    "number": 15,
+    "name": "Pay schedules and pay groups",
+    "title": "Pay schedules and pay groups in CentaHR",
+    "about": "When people are paid, and what comes out of their pay.",
+    "seconds": 57,
+    "made": "2026-12-26"
+  },
+  "run-payroll": {
+    "number": 16,
+    "name": "Run payroll",
+    "title": "How to run payroll in CentaHR",
+    "about": "Four steps, from the pay date to the payslips.",
+    "seconds": 64,
+    "made": "2026-12-26"
+  },
+  "approve-a-pay-run-and-send-the-taxes": {
+    "number": 17,
+    "name": "Approve a pay run and send the taxes",
+    "title": "Approve payroll and pay remittances in CentaHR",
+    "about": "For whoever signs off, and whoever pays PAYE, pension and NHF.",
+    "seconds": 61,
+    "made": "2026-12-26"
+  },
+  "salary-advances-and-claims": {
+    "number": 18,
+    "name": "Salary advances and claims",
+    "title": "Salary advances and expense claims in CentaHR",
+    "about": "Say yes or no to an advance, and pay people back for what they've spent.",
+    "seconds": 60,
+    "made": "2026-12-26"
+  },
+  "post-a-job": {
+    "number": 19,
+    "name": "Post a job",
+    "title": "How to post a job in CentaHR",
+    "about": "From the job details to the form people fill in.",
+    "seconds": 58,
+    "made": "2026-12-26"
+  },
+  "candidates-interviews-and-scorecards": {
+    "number": 20,
+    "name": "Candidates, interviews and scorecards",
+    "title": "Interview candidates in CentaHR",
+    "about": "Move people along, book the interview, and score everyone the same way.",
+    "seconds": 66,
+    "made": "2026-12-26"
+  },
+  "send-an-offer-and-get-it-signed": {
+    "number": 21,
+    "name": "Send an offer and get it signed",
+    "title": "Send an offer letter from CentaHR",
+    "about": "Write it once, send it, and get it back signed.",
+    "seconds": 57,
+    "made": "2026-12-26"
+  },
+  "objectives-and-tasks": {
+    "number": 22,
+    "name": "Objectives and tasks",
+    "title": "Set objectives and tasks in CentaHR",
+    "about": "Link what people do each day to what the company's trying to do.",
+    "seconds": 66,
+    "made": "2026-12-26"
+  },
+  "set-up-your-first-review-cycle": {
+    "number": 23,
+    "name": "Set up your first review cycle",
+    "title": "Set up performance reviews in CentaHR",
+    "about": "Questions, dates and who reviews whom, ready before it starts.",
+    "seconds": 62,
+    "made": "2026-12-26"
+  },
+  "do-a-review-and-check-the-ratings-are-fair": {
+    "number": 24,
+    "name": "Do a review, and check the ratings are fair",
+    "title": "Write a review and calibrate scores in CentaHR",
+    "about": "For managers writing reviews, and for whoever compares them.",
+    "seconds": 66,
+    "made": "2026-12-26"
+  },
+  "one-to-ones-and-feedback": {
+    "number": 25,
+    "name": "One-to-ones and feedback",
+    "title": "One-to-ones and feedback in CentaHR",
+    "about": "Regular chats that remember where you left off, and feedback while it's fresh.",
+    "seconds": 54,
+    "made": "2026-12-26"
+  },
+  "give-your-team-a-course-with-your-own-rules-in-it": {
+    "number": 26,
+    "name": "Give your team a course, with your own rules in it",
+    "title": "Assign courses to your staff in CentaHR",
+    "about": "Ready-made courses, with your company's own rules inside them.",
+    "seconds": 64,
+    "made": "2026-12-26"
+  },
+  "the-feed-and-shoutouts": {
+    "number": 27,
+    "name": "The feed and shoutouts",
+    "title": "The company feed and shoutouts in CentaHR",
+    "about": "News, thank-yous and birthdays, where everyone can see them.",
+    "seconds": 54,
+    "made": "2026-12-26"
+  },
+  "chat-groups-and-reported-messages": {
+    "number": 28,
+    "name": "Chat, groups and reported messages",
+    "title": "Team chat in CentaHR",
+    "about": "Work chats that stay at work, and what happens when someone reports one.",
+    "seconds": 52,
+    "made": "2026-12-26"
+  },
+  "clock-in-and-out": {
+    "number": 29,
+    "name": "Clock in and out",
+    "title": "How to clock in on the CentaHR app",
+    "about": "Clock in, clock out, and what to do if you forget.",
+    "seconds": 44,
+    "made": "2026-12-26"
+  },
+  "ask-for-leave": {
+    "number": 30,
+    "name": "Ask for leave",
+    "title": "How to ask for leave on the CentaHR app",
+    "about": "Ask from your phone, and see how many days you've got left.",
+    "seconds": 37,
+    "made": "2026-12-26"
+  },
+  "see-your-payslip": {
+    "number": 31,
+    "name": "See your payslip",
+    "title": "How to see your payslip on the CentaHR app",
+    "about": "What you were paid, what came out, and a copy to keep.",
+    "seconds": 44,
+    "made": "2026-12-26"
+  },
+  "claim-money-back": {
+    "number": 32,
+    "name": "Claim money back",
+    "title": "Claim an expense on the CentaHR app",
+    "about": "Take a photo of the receipt, and send it before you lose it.",
+    "seconds": 32,
+    "made": "2026-12-26"
+  },
+  "take-a-course": {
+    "number": 33,
+    "name": "Take a course",
+    "title": "Take a course on the CentaHR app",
+    "about": "Short lessons, a few questions, and a certificate at the end.",
+    "seconds": 44,
+    "made": "2026-12-26"
+  },
+  "your-tasks-and-your-review": {
+    "number": 34,
+    "name": "Your tasks and your review",
+    "title": "Tasks and reviews on the CentaHR app",
+    "about": "Keep your tasks up to date, and write your own side of your review.",
+    "seconds": 50,
+    "made": "2026-12-26"
+  },
+  "chat-and-give-a-shoutout": {
+    "number": 35,
+    "name": "Chat and give a shoutout",
+    "title": "Chat and shoutouts on the CentaHR app",
+    "about": "Message a colleague, and thank someone where everyone can see.",
+    "seconds": 42,
+    "made": "2026-12-26"
+  },
+  "i-cant-log-in": {
+    "number": 36,
+    "name": "I can't log in",
+    "title": "Can't log in to CentaHR? Try this",
+    "about": "A wrong address, a forgotten password, or an invite you never opened.",
+    "seconds": 43,
+    "made": "2026-12-26"
+  },
+  "it-says-im-not-at-my-assigned-location": {
+    "number": 37,
+    "name": "It says I'm not at my assigned location",
+    "title": "Can't clock in? Fix your location",
+    "about": "What to try when CentaHR says you're not at work, and you are.",
+    "seconds": 44,
+    "made": "2026-12-26"
+  },
+  "my-sign-in-code-or-email-hasnt-arrived": {
+    "number": 38,
+    "name": "My sign-in code or email hasn't arrived",
+    "title": "CentaHR code or email not arriving?",
+    "about": "Where to look, and when to ask for a new one.",
+    "seconds": 44,
+    "made": "2026-12-26"
+  },
+  "a-page-is-missing-from-my-menu": {
+    "number": 39,
+    "name": "A page is missing from my menu",
+    "title": "Why is a page missing in CentaHR?",
+    "about": "What you see depends on your role, and on who reports to you.",
+    "seconds": 42,
+    "made": "2026-12-26"
+  },
+  "assets-who-has-what": {
+    "number": 40,
+    "name": "Assets: who has what",
+    "title": "Keep track of company laptops and phones in CentaHR",
+    "about": "Record what you own, who has it, and what's broken.",
+    "seconds": 52,
+    "made": "2026-12-26"
+  },
+  "set-up-a-benefit": {
+    "number": 41,
+    "name": "Set up a benefit",
+    "title": "Set up staff benefits in CentaHR",
+    "about": "Health cover, a gym or a pension top-up: who can have it, and who pays.",
+    "seconds": 49,
+    "made": "2026-12-26"
+  },
+  "find-and-download-a-report": {
+    "number": 42,
+    "name": "Find and download a report",
+    "title": "Reports in CentaHR",
+    "about": "Every report in one place, and how to get it into a spreadsheet.",
+    "seconds": 48,
+    "made": "2026-12-26"
+  },
+  "your-plan-and-invoices": {
+    "number": 43,
+    "name": "Your plan and invoices",
+    "title": "Your CentaHR plan and billing",
+    "about": "What you pay, when it's due, and where the invoice goes.",
+    "seconds": 52,
+    "made": "2026-12-26"
+  }
+}

@@ -50,6 +50,7 @@ order: 1                  # position within the section
 updated: "2026-11-26"
 navTitle: "General settings"   # optional: shorter title for breadcrumbs
 short: "Cycle length and automatic appraisals."   # optional: one line for step lists
+video: "run-payroll"          # optional: a video from content/videos.json, shown under the title
 ---
 
 Article text in Markdown.
@@ -62,6 +63,10 @@ Articles can use, without importing:
 - `<CycleFlow />` and `<SetupSteps />`
 
 Link to other articles by their address, e.g. `[step 3](/performance/setup/review-templates#create-a-template)`. The build stops if a link points to a page or heading that doesn't exist.
+
+## Videos
+
+A video is three files in `public/videos`: `<name>.mp4`, its cover `<name>.jpg` and its captions `<name>.vtt`, plus an entry in `content/videos.json`. They're made by a script outside this repository, so change them there, not here. Several articles can show the same video. The build stops if an article names one that doesn't exist.
 
 ## Articles from the admin, later
 

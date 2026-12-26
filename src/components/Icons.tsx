@@ -140,3 +140,52 @@ export const PlusIcon = icon(
     <path d="M5 12h14" />
   </>,
 );
+
+/** Filled, so it reads as "play" at any size. */
+export function PlayIcon({ size = 20, ...props }: IconProps) {
+  return (
+    <svg viewBox="0 0 24 24" width={size} height={size} fill="currentColor" aria-hidden="true" focusable="false" {...props}>
+      <path d="M6 4.3v15.4a1.3 1.3 0 0 0 2 1.1l12.1-7.7a1.3 1.3 0 0 0 0-2.2L8 3.2a1.3 1.3 0 0 0-2 1.1z" />
+    </svg>
+  );
+}
+
+export const BriefcaseIcon = icon(
+  <>
+    <rect x="3" y="7" width="18" height="13" rx="2.5" />
+    <path d="M9 7V5.5A1.5 1.5 0 0 1 10.5 4h3A1.5 1.5 0 0 1 15 5.5V7" />
+    <path d="M3 12.5h18" />
+  </>,
+);
+
+export const BookIcon = icon(
+  <>
+    <path d="M12 6.5C10.3 5.2 7.8 4.5 4.5 4.5A1.5 1.5 0 0 0 3 6v11.5A1.5 1.5 0 0 0 4.5 19c3.3 0 5.8.7 7.5 2" />
+    <path d="M12 6.5c1.7-1.3 4.2-2 7.5-2A1.5 1.5 0 0 1 21 6v11.5a1.5 1.5 0 0 1-1.5 1.5c-3.3 0-5.8.7-7.5 2z" />
+  </>,
+);
+
+export const LaptopIcon = icon(
+  <>
+    <rect x="5" y="4.5" width="14" height="10.5" rx="2" />
+    <path d="M2.5 19h19" />
+  </>,
+);
+
+export const GiftIcon = icon(
+  <>
+    <rect x="3" y="8" width="18" height="4" rx="1" />
+    <path d="M5 12v7a1.5 1.5 0 0 0 1.5 1.5h11A1.5 1.5 0 0 0 19 19v-7" />
+    <path d="M12 8v12.5" />
+    <path d="M12 8S10.5 3.5 8 3.5a2.25 2.25 0 0 0 0 4.5h8a2.25 2.25 0 0 0 0-4.5C13.5 3.5 12 8 12 8z" />
+  </>,
+);
+
+export const ChartIcon = icon(
+  <>
+    <path d="M4 20h16" />
+    <path d="M7 16v-5" />
+    <path d="M12 16V5" />
+    <path d="M17 16V9" />
+  </>,
+);

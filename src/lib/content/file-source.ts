@@ -31,6 +31,7 @@ function toArticle(file: string, raw: string): Article {
     short: text(data, "short", file, false),
     summary: text(data, "summary", file)!,
     updated: text(data, "updated", file)!,
+    video: text(data, "video", file, false),
     body: content,
   };
 }

@@ -3,8 +3,10 @@ import GithubSlugger from "github-slugger";
 
 import { fileSource } from "./file-source";
 import type { Article, Collection, ContentSource, Section } from "./types";
+import { hasVideo } from "./videos";
 
 export type { Article, ArticleMeta, Collection, IconName, Section } from "./types";
+export { getVideo, videoSchema, type ArticleVideo } from "./videos";
 
 // Swap for an API source when articles move into the admin.
 const source: ContentSource = fileSource;
@@ -33,6 +35,9 @@ export const getContent = cache(async (): Promise<Content> => {
     }
     if (seen.has(article.slug)) throw new Error(`${article.slug}: listed twice`);
     seen.add(article.slug);
+    if (article.video && !hasVideo(article.video)) {
+      throw new Error(`${article.slug}: there's no video "${article.video}"`);
+    }
   }
 
   const rank = (article: Article) => {

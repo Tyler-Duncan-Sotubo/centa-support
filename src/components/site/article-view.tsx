@@ -2,11 +2,14 @@ import {
   getHeadings,
   getNeighbours,
   getSectionArticles,
+  getVideo,
+  videoSchema,
   type Article,
   type Collection,
 } from "@/lib/content";
 import { renderArticle } from "@/lib/content/render";
 
+import { ArticleVideo } from "./article-video";
 import { HelpBox, PageColumns, PageShell } from "./page-shell";
 import { AuthorLine, Breadcrumbs } from "./parts";
 import { PrevNext, SectionNav } from "./rails";
@@ -57,6 +60,15 @@ export async function ArticleView({ article, collection }: { article: Article; c
           </h1>
           <p className="mt-3 text-[1.15rem] leading-relaxed text-ink-2">{article.summary}</p>
           <AuthorLine updated={article.updated} />
+          {article.video ? (
+            <>
+              <ArticleVideo key={article.video} video={getVideo(article.video)} />
+              <script
+                type="application/ld+json"
+                dangerouslySetInnerHTML={{ __html: JSON.stringify(videoSchema(article.video)) }}
+              />
+            </>
+          ) : null}
           <div className="article mt-8 border-t border-line-soft pt-8">{content}</div>
         </article>
 

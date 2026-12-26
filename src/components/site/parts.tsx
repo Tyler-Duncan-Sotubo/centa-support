@@ -3,11 +3,17 @@ import Link from "next/link";
 import { BrandRing } from "@/components/BrandRing";
 import { CentaLogo } from "@/components/CentaLogo";
 import {
+  BookIcon,
+  BriefcaseIcon,
   CalendarIcon,
+  ChartIcon,
   ChevronRightIcon,
   ClockIcon,
+  GiftIcon,
   GridIcon,
   KeyIcon,
+  LaptopIcon,
+  MessageIcon,
   TargetIcon,
   UsersIcon,
   WalletIcon,
@@ -23,6 +29,12 @@ const MODULE_ICONS = {
   calendar: CalendarIcon,
   wallet: WalletIcon,
   grid: GridIcon,
+  briefcase: BriefcaseIcon,
+  book: BookIcon,
+  chat: MessageIcon,
+  laptop: LaptopIcon,
+  gift: GiftIcon,
+  chart: ChartIcon,
 } as const;
 
 export function ModuleIcon({
