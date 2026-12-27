@@ -11,9 +11,14 @@ import { APP_LOGIN_URL } from "@/lib/site";
  */
 export function SiteHeader({ children, ring = false }: { children?: ReactNode; ring?: boolean }) {
   return (
-    <header className="relative overflow-hidden bg-panel">
+    <header className="relative bg-panel">
+      {/* The ring bleeds off the edge, so it is clipped here and not on the
+          header itself: search suggestions drop out of the band, and
+          overflow-hidden on the header would cut them off. */}
       {ring ? (
-        <BrandRing className="pointer-events-none absolute -right-44 top-1/2 hidden size-[460px] -translate-y-1/2 lg:block" />
+        <div className="pointer-events-none absolute inset-0 hidden overflow-hidden lg:block">
+          <BrandRing className="absolute -right-44 top-1/2 size-[460px] -translate-y-1/2" />
+        </div>
       ) : null}
       <div className="relative mx-auto flex max-w-[1180px] items-center justify-between gap-4 px-5 pt-5 sm:px-8">
         <Link href="/" className="flex items-center gap-3 rounded-lg">
