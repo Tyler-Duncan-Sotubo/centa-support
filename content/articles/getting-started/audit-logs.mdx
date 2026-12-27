@@ -1,0 +1,47 @@
+---
+title: "See who changed what"
+summary: "Look up who made a change, when they made it, and what it was before."
+section: "admins"
+order: 7
+updated: "2026-12-26"
+---
+CentaHR keeps a record of changes and sign-ins. If a salary looks different or a record has gone, this is where to look. It's for admins and HR managers.
+
+## Find a change
+
+1. Open **Settings → Audit logs**. The newest are at the top.
+2. Look for the person, the time, or what was changed.
+3. Open its menu and choose **View details**.
+
+<Screen
+  label="Audit logs: three changes, with who made each one, when, the action and what it was made to."
+  path={["Settings", "Audit logs"]}
+  title="Audit logs"
+  caption="Names are examples."
+>
+  <Card>
+    <Table
+      columns="1.3fr 1.2fr 0.8fr 1fr 0.3fr"
+      head={["User", "When", "Action", "Entity", ""]}
+      rows={[
+        [<Person name="Ngozi Obi" />, "Today, 9:14 AM", "Update", "Employee", <More />],
+        [<Person name="Tunde Bakare" />, "Yesterday, 4:02 PM", "Approve", "Leave", <More />],
+        [<Person name="Amaka Okafor" />, "Yesterday, 11:30 AM", "Create", "Pay group", <More />],
+      ]}
+    />
+  </Card>
+</Screen>
+
+The details show who it was, when, what they did, the address of the computer or phone they used, and what changed.
+
+## Before you ask someone about it
+
+Most surprises have an ordinary reason: a request that was approved, a pay run, or an import. Look at what else happened around the same time first.
+
+## Sign-ins
+
+To see only who has signed in and when, open **Settings → Roles & permissions** and go to **Security history**. If you see one that nobody can explain, change that person's password and check that [two-step sign-in](/getting-started/roles-and-access#sign-in-protection) is on.
+
+<Callout type="note" title="It can't be edited">
+  Nobody can change or delete what's in the log, including admins. That's what makes it worth having.
+</Callout>

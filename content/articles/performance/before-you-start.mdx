@@ -3,28 +3,28 @@ title: "Before you start"
 summary: "The people data Performance depends on, and how to check it before your first cycle."
 section: "start"
 order: 2
-updated: "2026-11-29"
+updated: "2026-12-26"
 ---
 Performance runs on your people data: who works here, who reports to whom, and who can log in. Wrong reporting lines are the most common reason an appraisal goes to the wrong person, so check these first.
 
-- [ ] **Employees are in CentaHR with the right status.** Automatic appraisals include people who are Active or on Probation. People on leave aren't added automatically, so add them by hand if they should be appraised. Check under **Staff → Employees**.
+- [ ] **Employees are in CentaHR with the right status.** Automatic appraisals include people who are Active or on Probation. People on leave aren't added automatically, so add them by hand if they should be appraised. Check under **People → Employees**.
 - [ ] **Everyone has a line manager.** The line manager writes the person's appraisal and approves their tasks. See [set reporting lines](#set-reporting-lines).
 - [ ] **Line managers can log in.** A manager without a CentaHR login can't write reviews, so their people's appraisals go to the default manager instead.
 - [ ] **A default manager is set.** They stand in for anyone without a line manager, including the person at the top of the org chart. See [choose a default manager](#choose-a-default-manager).
-- [ ] **Departments and job roles are filled in** under **Staff → Settings**. Departments filter appraisals and reports, and job roles hold expected competency levels.
-- [ ] **Teams exist for shared work.** Team tasks are given to a team from **Staff → Teams**.
+- [ ] **Departments and job roles are filled in** under **People → Structure**. Departments filter appraisals and reports, and job roles hold expected competency levels.
+- [ ] **Teams exist for shared work.** Team tasks are given to a team from **People → Structure → Teams**.
 - [ ] **People have the right roles.** See [roles](#roles).
 - [ ] **Employees have logins.** Self reviews, tasks and feedback need a CentaHR login. A manager can still appraise someone who hasn't signed in yet.
 
 ## Set reporting lines
 
-1. Go to **Staff → Org chart** and select a person.
+1. Go to **People → Org chart** and select a person.
 2. Under **Reports to**, click **Change manager**.
 3. Choose their manager and save.
 
 <Screen
   label="A person's panel on the org chart: who they report to, a Change manager button, and their direct reports."
-  path={["Staff", "Org chart"]}
+  path={["People", "Org chart"]}
   title="Org chart"
   caption="Names in these drawings are examples."
 >
@@ -56,14 +56,14 @@ A change takes effect straight away for new appraisals and task approvals. Appra
 
 The default manager approves and appraises for anyone without a line manager, and for imported employees with none.
 
-1. Open your avatar menu at the top right and choose **Users**.
+1. Open **Settings → Roles & permissions**.
 2. Open the **Approvals** tab.
 3. Under **Default manager**, choose someone senior, such as the head of HR. It saves straight away.
 
 <Screen
-  label="The Default manager setting on the Approvals tab of the Team and security page, with a manager chosen."
-  path={["Account", "Users"]}
-  title="Team and security"
+  label="The Default manager setting on the Approvals tab of Roles & permissions, with a manager chosen."
+  path={["Settings", "Roles & permissions"]}
+  title="Roles & permissions"
 >
   <Tabs items={[{ label: "Users" }, { label: "Roles" }, { label: "Approvals", active: true }, { label: "Two-step sign-in" }, { label: "Security history" }]} />
   <Card
@@ -76,7 +76,7 @@ The default manager approves and appraises for anyone without a line manager, an
 
 ## Roles
 
-Give roles under your avatar menu → **Users**: open a person's menu, choose **Edit**, pick the **Role** and save.
+Give roles in **Settings → Roles & permissions**: open a person's menu, choose **Edit**, pick the **Role** and save.
 
 | Role | What they can do in Performance |
 | --- | --- |

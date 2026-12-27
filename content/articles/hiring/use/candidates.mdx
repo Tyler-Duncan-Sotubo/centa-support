@@ -1,0 +1,62 @@
+---
+title: "Candidates and the talent pool"
+navTitle: "Candidates"
+summary: "Move people from stage to stage, read what they sent, and write to them."
+section: "use"
+order: 2
+updated: "2026-12-26"
+video: "candidates-interviews-and-scorecards"
+---
+Open a job from **Hiring → Jobs** to see everyone who applied for it.
+
+## Move people along
+
+- **Board** shows each stage as a column. Drag someone's card to the next one.
+- **List** shows everyone as a table. Tick several people and use **Move selected** to move them together.
+
+<Screen
+  label="A job's Board: columns for Applied, Phone call, Interview and Offer, with a card for each candidate."
+  path={["Hiring", "Jobs", "Sales Lead"]}
+  title="Sales Lead"
+  actions={<><Button variant="outline">Edit job</Button><Button>Add candidate</Button></>}
+  caption="Names are examples."
+>
+  <Segmented items={["Board", "List"]} active="Board" />
+  <Columns template="1fr 1fr 1fr">
+    <Stack><SectionLabel>Applied</SectionLabel><Card tight><Person name="Musa Bello" sub="Applied 4 January" /></Card><Card tight><Person name="Ife Adeniyi" sub="Applied 5 January" /></Card></Stack>
+    <Stack><SectionLabel>Interview</SectionLabel><Card tight><Person name="Ada Nnadi" sub="Applied 2 January" /></Card></Stack>
+    <Stack><SectionLabel>Offer</SectionLabel><Meta>Nobody here yet</Meta></Stack>
+  </Columns>
+</Screen>
+
+Moving someone to an interview stage asks you to [book the interview](/hiring/use/interviews). Moving them to an offer stage asks [which letter to use](/hiring/use/send-an-offer).
+
+## One person's page
+
+Click a candidate to open their page:
+
+| Tab | What's there |
+| --- | --- |
+| **Details** | Their CV, education, experience, and answers to your questions |
+| **Resume score** | A quick reading of their CV by Centa AI, with strengths and weaknesses |
+| **Interview** | When it is, how long, who's asking the questions, and the meeting link |
+| **Grading** | The interviewers' scores |
+| **Stage history** | Every move, when it happened and who made it |
+| **Messages** | What you've sent them |
+
+<Callout type="warning" title="The resume score is a guide, not a decision">
+  It reads what's written on a CV, and good people write bad ones. Read the CV yourself before you turn anyone down.
+</Callout>
+
+## Write to someone
+
+1. Open the **Messages** tab on their page.
+2. Write a subject and a message, and click **Send**.
+
+It goes from CentaHR in your name. If they reply, it comes to your own inbox. Everything you've sent is listed underneath, and one that didn't get through is marked **Not sent**.
+
+Let people know when it's a no, too. It takes a minute, and they remember it.
+
+## The talent pool
+
+**Hiring → Talent pool** is everyone who has applied, for any job. When a new job opens, search here first. The person who came second last time may be just right.

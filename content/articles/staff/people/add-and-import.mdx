@@ -1,83 +1,79 @@
 ---
 title: "Add and import employees"
-summary: "Add people one at a time with all their details, or many at once from a spreadsheet."
+summary: "Add one person with a short form, or upload the staff list you already have."
 section: "people"
 order: 2
-updated: "2026-11-26"
+updated: "2026-12-26"
+video: "upload-staff-from-your-own-spreadsheet"
 ---
-Add the people who already work for you here. For someone about to start, [send an onboarding invite](/staff/lifecycle/onboard-a-new-joiner) instead, so they fill in their own details.
-
-However you add someone, they get an email inviting them to set a password and sign in.
+Only four things are needed to add someone: first name, last name, work email and start date. However you add them, they get an email inviting them to set a password and sign in.
 
 ## Add one person
 
-On **Staff → Employees**, click **Add employee**. **Invite Employees** has five parts:
+On **People → Employees**, click **Add employee**.
 
 | Part | What to enter |
 | --- | --- |
-| Basic Info | Employee ID, first and last name, and work email |
-| Work | Department, job role, location and pay group; employment status, start date, probation end date and whether they're confirmed; and their **Role**, which decides what they can do in CentaHR |
-| Personal | Date of birth, phone, gender, marital status, address, state, country and an emergency contact |
-| Financial & Compensation Info | Yearly gross salary, TIN, pension PIN, NHF number, bank and account number, and whether NHF applies |
-| Dependents | Family members, with their relationship and date of birth, and whether each is a beneficiary |
+| **Who's joining** | First name, last name, **Work email** and **Start date**. This is all you have to fill in. |
+| **Send onboarding tasks** | Switch it on for someone new. Choose **Which tasks**, and they fill in their own details. See [onboard a new joiner](/staff/lifecycle/onboard-a-new-joiner). |
+| **Work** | Department, job role, office, employment status, **Access in Centa** and **Employee ID** |
+| **Pay** | **Gross salary (₦ a year)**, pay group and cost center |
+| **Personal and bank details** | Date of birth, phone, address, emergency contact, TIN, pension PIN, NHF number and bank account |
 
 <Screen
-  label="The Work part of Invite Employees: department, job role, location, pay group, employment status, start date, probation end date and role."
-  path={["Staff", "Employees", "Add employee"]}
-  title="Invite Employees"
+  label="The Add employee form: Who's joining filled in with a name, email and start date, the Send onboarding tasks switch, and optional Work details."
+  path={["People", "Employees", "Add employee"]}
+  title="Add employee"
+  description="Their name, email and start date are all you need. Everything else can wait."
   caption="Names are examples."
 >
-  <Card title="Work">
+  <Card title="Who's joining">
     <Columns template="1fr 1fr">
-      <Field label="Department">
-        <Select value="Sales" />
-      </Field>
-      <Field label="Job Role">
-        <Select value="Account Executive" />
-      </Field>
-      <Field label="Location">
-        <Select value="Head Office" />
-      </Field>
-      <Field label="Pay Group">
-        <Select value="Monthly staff" />
-      </Field>
-      <Field label="Employment Status" required>
-        <Select value="Probation" />
-      </Field>
-      <Field label="Employment Start Date" required>
-        <Input value="5 January 2027" />
-      </Field>
-      <Field label="Probation End Date">
-        <Input value="5 April 2027" />
-      </Field>
-      <Field label="Role" required>
-        <Select value="Team Member" />
-      </Field>
+      <Field label="First name" required><Input value="Tobi" /></Field>
+      <Field label="Last name" required><Input value="Adewale" /></Field>
+      <Field label="Work email" required><Input value="tobi@okaforfoods.com" /></Field>
+      <Field label="Start date" required><Input value="5 January 2027" /></Field>
+    </Columns>
+  </Card>
+  <Card>
+    <Row label="Send onboarding tasks" hint="They get a checklist to work through, and fill in their own personal and bank details."><Toggle on /></Row>
+  </Card>
+  <Card title="Work" description="Optional">
+    <Columns template="1fr 1fr">
+      <Field label="Employment status"><Select value="Probation" /></Field>
+      <Field label="Probation ends"><Input value="5 April 2027" /></Field>
     </Columns>
   </Card>
 </Screen>
 
-Click **Submit**.
-
-- **The bank account is checked** as you enter it. **Account Verified** shows the name on the account, so you can see it's the right one.
-- **Gross salary is yearly.** Payroll pays a twelfth of it each month.
-- **Most people are Team Members.** See [roles and access](/getting-started/roles-and-access) for the others.
+- **No employee ID?** Leave it blank and we'll give them the next free number.
+- **Gross salary is for the year.** Payroll pays a twelfth of it each month.
+- **Access in Centa** is Employee unless you change it. See [roles and access](/getting-started/roles-and-access).
 
 Then give them a line manager: on their profile's **Employment** tab, click **Change Manager** under **Reporting Manager**. Or use the [org chart](/staff/company/org-chart).
 
-## Import many people
+## Upload many people
 
-1. On **Staff → Employees**, click **Upload employees**.
-2. Click **Download Example**, and fill in the spreadsheet with one person per row.
-3. Drag the file into **Upload CSV File**, or click to choose it. CSV and Excel (.xlsx) files both work.
-4. Click **Add**.
+Use the spreadsheet you already have. You don't need our layout, as long as the first row is headings.
 
-Each person gets their invitation. Rows with a problem are skipped and the rest are added, and you're told which rows to fix and upload again.
+1. On **People → Employees**, click **Upload employees**.
+2. **Choose your file.** Excel or CSV, with up to 600 people. Starting from scratch? Click **Download template**, which has your own departments, job roles and offices to pick from.
+3. **Match the columns.** Beside each one, say what it is. If there's one you don't need, choose **Leave out**.
+4. **Sort out new names.** If your file has a department or job role that isn't in CentaHR, you can create it, or pick the one you meant. That's how “Fin. Dept” becomes Finance.
+5. **Check the list.** You'll see how many people are **To add**, **To update** and **Need fixing**. Open a row to correct it, and click **Save row**.
+6. Add everyone.
 
-### Getting the file right
+Nothing is saved until you've checked it. If a few people can't be added, they're listed with the reason. Fix them there and add them, and nobody is added twice.
 
-- **Employee Number and Email are required** for every row. Each email can only belong to one person.
-- **Names must match CentaHR exactly:** department, job role, location and pay group. Create any that are missing first. See [departments and job roles](/staff/company/departments-and-job-roles).
-- **Manager Email** sets each person's line manager. It can be someone else in the same file.
-- **Have a Managing Director job role.** People with no manager email report to whoever holds it. The import won't run without it.
-- **Is Head of Department** is Yes or No, with one head per department.
+### What the columns can be
+
+- **Needed:** a name (first and last, or one **Full name** column), **Email** and **Start date**.
+- **Work:** **Employee ID**, **Department**, **Job role**, **Location**, **Employment status**, **Pay group** and **Access in Centa**.
+- **Pay:** **Gross salary (a year)** or **Gross salary (a month)**. We do the sums.
+- **Manager's email** sets their line manager. It can be someone else in the same file.
+
+Someone who's already in CentaHR is updated, not added again.
+
+## Fill in the gaps
+
+Whatever you left out is listed under **Missing details**, on **People → Employees**. Each thing that's missing is a link to the place you fill it in.

@@ -1,0 +1,60 @@
+---
+title: "Record what you own and who has it"
+navTitle: "Record your equipment"
+summary: "Add your laptops, phones and furniture, lend them out, and know where everything is."
+section: "use"
+order: 1
+updated: "2026-12-26"
+video: "assets-who-has-what"
+---
+Open **People → Assets management**. Each asset has its details, what it's worth, where it is, and who has it.
+
+## Add an asset
+
+1. Click **Add asset**.
+2. Fill in what it is: its name, category, model and **Serial number**. The serial number is what proves it's yours, so it's worth finding.
+3. Under **Value**, add the **Purchase price** and **Purchase date**. CentaHR works out what it's worth today.
+4. Choose the **Office** it's kept at.
+5. If someone already has it, choose them under **Assign to**.
+6. Click **Add asset**.
+
+Have you got a list already? Click **Import** and upload it instead.
+
+<Screen
+  label="The Assets page: a laptop lent to Chinedu Eze, a monitor nobody has, and a phone being repaired."
+  path={["People", "Assets management"]}
+  title="Assets"
+  actions={<><Button variant="outline">Import</Button><Button>Add asset</Button></>}
+  caption="Names and figures are examples."
+>
+  <Card>
+    <Table
+      columns="1.3fr 1.2fr 0.8fr 1fr 1fr 0.3fr"
+      head={["Asset", "Assigned to", "Category", "Current value", "Status", ""]}
+      rows={[
+        ["MacBook Pro 16”", <Person name="Chinedu Eze" />, "Laptop", "₦1,450,000", <Badge tone="primary">Assigned</Badge>, <More />],
+        ["Dell 27” monitor", "Unassigned", "Monitor", "₦180,000", <Badge tone="success">Available</Badge>, <More />],
+        ["Samsung A55", "Unassigned", "Phone", "₦310,000", <Badge tone="warning">Maintenance</Badge>, <More />],
+      ]}
+    />
+  </Card>
+</Screen>
+
+## Lend it to someone
+
+Open the asset's menu, choose **Assign**, and pick the person. It shows under **Assets** on their phone and on the website, with its serial number, so everyone agrees on who has it.
+
+## When something breaks
+
+Staff report a problem from their phone, with a photo if they like. It lands in **People → Health**. Open its menu and choose **Update report**:
+
+- **Report status** is where you've got to: **Open**, **Under review** or **Resolved**.
+- **Asset status** is what happened to the thing itself: **Available**, **Assigned**, **Maintenance**, **Retired** or **Lost**.
+
+## When someone leaves
+
+Returning company equipment is on their offboarding list, so it doesn't get forgotten. See [offboard someone](/staff/lifecycle/offboard-someone). When you have it back, set the asset to **Available**.
+
+## See it all together
+
+An asset's page shows its value year by year. Use the **Category** and **Location** filters on the list to answer questions such as how many laptops there are in Abuja.

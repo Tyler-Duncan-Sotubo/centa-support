@@ -1,0 +1,60 @@
+---
+title: "Set up a benefit"
+summary: "Say who it's for, what it covers and who pays, and people can join it themselves."
+section: "use"
+order: 1
+updated: "2026-12-26"
+video: "set-up-a-benefit"
+---
+A benefit is anything you offer on top of pay, such as health cover, a gym, or life cover. Benefits are under **Pay → Benefits**.
+
+You need two things: a **group**, which says who can have it, and the **benefit** itself.
+
+## 1. Make a group
+
+1. Open **Pay → Benefits** and click **New group**.
+2. Name it, such as Confirmed staff.
+3. Under **Eligibility**, choose who's in it. You can keep it to **Only confirmed employees**, set **Minimum months employed**, set a **Minimum age**, or list the departments and employment types.
+4. Click **Add group**.
+
+Leave everything empty and the group is all your staff.
+
+## 2. Add the benefit
+
+1. Click **Add benefit**.
+2. Give it a **Name**, a **Category** and a start date, and choose the **Benefit group** you've just made.
+3. Tick the **Coverage levels** you offer, such as **Employee Only** or **Employee + Family**.
+4. Under **Monthly cost**, put what each level costs a month.
+5. Under **Who pays**, choose **Employee**, **Employer** or **Shared**. If it's shared, put your part as a percentage.
+6. Click **Add plan**.
+
+<Screen
+  label="A new benefit plan: Family health cover, two coverage levels with their monthly cost, and who pays set to Shared at 60 percent."
+  path={["Pay", "Benefits"]}
+  title="New benefit plan"
+  actions={<><Button variant="outline">Cancel</Button><Button>Add plan</Button></>}
+  caption="Figures are examples."
+>
+  <Columns>
+    <Card title="Plan">
+      <Field label="Name"><Input value="Family health cover" /></Field>
+      <Field label="Category"><Select value="Health" /></Field>
+      <Field label="Benefit group"><Select value="Confirmed staff" /></Field>
+    </Card>
+    <Card title="Coverage">
+      <Inline><Check checked label="Employee Only" /><Check checked label="Employee + Family" /></Inline>
+      <Field label="Who pays"><Segmented items={["Employee", "Employer", "Shared"]} active="Shared" /></Field>
+      <Field label="Employer contribution (%)"><Input value="60" /></Field>
+    </Card>
+  </Columns>
+</Screen>
+
+## 3. Tell people
+
+It's on **Benefits** in the app and on the website for everyone in the group, but people only join what they know about. [Post it in the feed](/culture/feed), with a line on what it costs them.
+
+They choose a level and join by themselves. See [join a benefit](/benefits/join-a-benefit).
+
+## Change or end one
+
+Use the benefit's menu to **Edit** or **Delete** it. To stop offering it from a date, edit it and set the **End date**.

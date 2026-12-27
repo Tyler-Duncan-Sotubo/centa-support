@@ -1,7 +1,7 @@
 import Link from "next/link";
 
-import { ChevronRightIcon } from "@/components/Icons";
-import { getSections, type CollectionSummary } from "@/lib/content";
+import { ChevronRightIcon, PlayIcon } from "@/components/Icons";
+import { getSections, getVideo, type CollectionSummary } from "@/lib/content";
 
 import { HelpBox, PageColumns, PageShell } from "./page-shell";
 import { Breadcrumbs, ModuleIcon } from "./parts";
@@ -64,6 +64,13 @@ export async function CollectionView({ collection }: { collection: CollectionSum
                         {article.summary}
                       </span>
                     </span>
+                    {article.video ? (
+                      <span className="flex shrink-0 items-center gap-1.5 rounded-full bg-primary-soft px-2.5 py-1 text-[13px] font-semibold tabular-nums text-primary">
+                        <PlayIcon size={11} />
+                        <span className="sr-only">Has a video, </span>
+                        {getVideo(article.video).length}
+                      </span>
+                    ) : null}
                     <ChevronRightIcon size={18} className="shrink-0 text-ink-4 group-hover:text-primary" />
                   </Link>
                 </li>

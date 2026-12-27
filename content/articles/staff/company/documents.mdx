@@ -1,0 +1,67 @@
+---
+title: "Company documents"
+summary: "Keep company files in folders, find them again, and know what belongs somewhere else."
+section: "company"
+order: 4
+updated: "2026-12-26"
+---
+**Docs**, in the menu, is a shared place for the people who run HR and payroll to keep company files: policies, registration papers, letters and reports.
+
+Staff don't see it. To give everyone something to read, [post it in the feed](/culture/feed) or [send it in a chat](/culture/chat-and-groups).
+
+## Add a folder
+
+1. Open **Docs** and click **New folder**.
+2. Name it, such as Policies.
+3. To put it inside another folder, choose that one under **Parent folder**.
+4. Click **Create folder**.
+
+<Screen
+  label="Docs: folders for Policies, Company registration and Insurance on the left, and two files in Policies on the right."
+  path={["Docs"]}
+  title="Docs"
+  actions={<Button>Upload file</Button>}
+>
+  <Columns template="1fr 1.8fr">
+    <Stack gap={8}>
+      <ListRow active title="Policies" />
+      <ListRow title="Company registration" />
+      <ListRow title="Insurance" />
+    </Stack>
+    <Card title="Policies">
+      <Table
+        columns="1.6fr 0.8fr 1fr"
+        head={["Name", "Type", "Uploaded"]}
+        rows={[
+          ["Staff handbook 2027.pdf", "Policy", "4 January 2027"],
+          ["Leave policy.pdf", "Policy", "12 December 2026"],
+        ]}
+      />
+    </Card>
+  </Columns>
+</Screen>
+
+## Add a file
+
+1. Open the folder and click **Upload file**.
+2. Choose the file, and say what type it is.
+3. Click **Upload**.
+
+Search looks through file names, so name files the way you'd look for them. “Leave policy 2027” is easier to find than “Final v3”.
+
+## Where other files go
+
+| File | Where to keep it |
+| --- | --- |
+| Someone's contract, ID or certificate | On that person's [profile](/staff/people/employee-profile) |
+| Payslips | They're on each person's profile already |
+| Offer letters | Under [Offers](/hiring/use/send-an-offer), signed and unsigned |
+| Receipts for claims | With the [claim](/payroll/use/claims) |
+
+<Callout type="note" title="Keep one person's papers on their profile">
+  Everyone who works in **Docs** can find what's there. Medical letters, warnings and anything else about one person belong on that person's profile.
+</Callout>
+
+## Tidy up
+
+Use a file's menu to open or delete it. A folder has to be empty before you can delete it.

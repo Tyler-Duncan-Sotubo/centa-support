@@ -1,4 +1,17 @@
-export type IconName = "target" | "clock" | "users" | "key" | "calendar" | "wallet" | "grid";
+export type IconName =
+  | "target"
+  | "clock"
+  | "users"
+  | "key"
+  | "calendar"
+  | "wallet"
+  | "grid"
+  | "briefcase"
+  | "book"
+  | "chat"
+  | "laptop"
+  | "gift"
+  | "chart";
 
 export type Section = { id: string; title: string };
 
@@ -31,6 +44,8 @@ export type ArticleMeta = {
   summary: string;
   /** YYYY-MM-DD. */
   updated: string;
+  /** A support video from content/videos.json, shown above the text. */
+  video?: string;
 };
 
 export type Article = ArticleMeta & {

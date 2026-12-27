@@ -1,0 +1,69 @@
+---
+title: "Approve and pay claims"
+navTitle: "Claims"
+summary: "Decide who signs off expenses, look at each receipt, and pay people back with their salary."
+section: "use"
+order: 5
+updated: "2026-12-26"
+video: "salary-advances-and-claims"
+---
+When someone spends their own money for work, they send a claim with the receipt. You'll find them all under **Pay → Reimbursements**.
+
+## Choose who approves
+
+1. Open **Pay settings**, the link at the foot of the **Pay** menu.
+2. Go to **Reimbursement approvals**.
+3. Switch on **Multi-level approval** and choose who decides, in order. The line manager first and then Finance suits most companies. It saves as you go.
+
+**Fallback approvers** can approve at any step, which helps when someone's away. Without multi-level approval, a claim is approved as soon as it's sent, so we'd switch it on.
+
+## Decide on a claim
+
+Each claim reaches whoever's turn it is in **Approvals**. HR and payroll can also see every claim on **Reimbursements**.
+
+1. Open the claim's menu and choose **View receipt**. Check the date and the amount match.
+2. Choose **Review** from the same menu.
+3. Approve it, or reject it and say why. They see your reason.
+
+<Screen
+  label="The Reimbursements page: a taxi claim marked Requested, a hotel claim marked Pending and a stationery claim marked Paid."
+  path={["Pay", "Reimbursements"]}
+  title="Reimbursements"
+  actions={<><Button variant="outline">Import</Button><Button>Add new</Button></>}
+  caption="Names and figures are examples."
+>
+  <Card>
+    <Table
+      columns="1.3fr 1fr 1.3fr 0.8fr 0.9fr 0.3fr"
+      head={["Requester", "Category", "Purpose", "Amount", "Status", ""]}
+      rows={[
+        [<Person name="Chinedu Eze" />, "Transport", "Taxi to a client in Ikeja", "₦12,000", <Badge tone="warning">Requested</Badge>, <More />],
+        [<Person name="Bola Ahmed" />, "Accommodation", "Two nights in Abuja", "₦96,000", <Badge tone="primary">Pending</Badge>, <More />],
+        [<Person name="Adaeze Okafor" />, "Supplies", "Printer paper", "₦8,500", <Badge tone="success">Paid</Badge>, <More />],
+      ]}
+    />
+  </Card>
+</Screen>
+
+## What each status means
+
+| Status | What it means |
+| --- | --- |
+| **Requested** | Waiting for someone to approve it |
+| **Pending** | Approved, not yet paid |
+| **Paid** | Paid back with a pay run |
+| **Rejected** | Turned down, with a reason |
+
+## Pay people back
+
+You don't pay claims one by one. Approved claims are added to the person's pay for the month they were sent in, and show on their payslip. When the pay run is approved, they change to **Paid**.
+
+<Callout type="warning" title="Clear your claims before you run payroll">
+  A pay run only includes claims that have already been approved. Look at **Reimbursements** first, and decide on anything still marked **Requested** for that month.
+</Callout>
+
+## Add one yourself
+
+To add a claim for someone, click **Add new** and choose the person. To bring in a list, click **Import**.
+
+For how staff send a claim, see [claim money back](/payroll/claim-money-back).
