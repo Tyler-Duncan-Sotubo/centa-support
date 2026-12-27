@@ -4,7 +4,7 @@ navTitle: "Shifts"
 summary: "Create shift patterns with their own hours, working days and clocking rules."
 section: "setup"
 order: 3
-updated: "2026-12-26"
+updated: "2026-12-27"
 video: "shifts-and-rotas"
 ---
 A shift is a pattern of hours, such as a morning shift from 7:00 to 15:00. Use shifts when people work different hours; you give people their shifts on the [rota](/attendance/setup/rota).
@@ -67,6 +67,14 @@ Open **Time settings**, at the foot of the **Time** menu, choose **Shifts**, and
 | 3 | Late tolerance (minutes) | Minutes after the shift starts before a clock-in counts as late. |
 | 4 | Allow early clock-in | Lets people clock in before the shift starts, up to the minutes you set. Off, nobody can clock in before the start time. |
 | 5 | Allow late clock-out | Counts time after the shift ends as overtime, up to the minutes you set. Without it, staying late doesn't add overtime. People can always clock out. |
+
+## Shifts that run past midnight
+
+Put in the times as they are, such as 22:00 to 06:00. When the end time isn't after the start time, the shift ends the next day, and the form says so.
+
+- **It counts on the day it starts.** Monday's 22:00 shift is Monday's on the rota, the timesheet and every report, even though it ends on Tuesday.
+- **People clock out the next morning** as usual, up to eight hours after the shift ends.
+- **Someone who arrives after midnight** is late for that shift. They aren't early for the next one.
 
 ## Things to know
 

@@ -4,7 +4,7 @@ navTitle: "Interviews"
 summary: "Book an interview, score everyone the same way, and see the month at a glance."
 section: "use"
 order: 3
-updated: "2026-12-26"
+updated: "2026-12-27"
 video: "candidates-interviews-and-scorecards"
 ---
 Before you meet anyone, [make a scorecard](/hiring/setup/pipeline-and-scorecards#scorecards). It keeps interviews fair, and makes the choice at the end much easier.
@@ -16,9 +16,10 @@ Before you meet anyone, [make a scorecard](/hiring/setup/pipeline-and-scorecards
 3. Under **Interviewer**, choose who's asking the questions. You can choose more than one.
 4. Pick the **Scorecard template** they'll use.
 5. Choose the **Interview mode**: **Virtual**, **Onsite** or **Phone**. For a video call, paste its link.
-6. Click **Schedule**.
+6. Under **Email template**, choose the message to send the candidate.
+7. Click **Schedule**.
 
-<Screen label="The Schedule interview window: date and time, duration, two interviewers, the scorecard and the interview mode." bare>
+<Screen label="The Schedule interview window: date and time, duration, two interviewers, the scorecard, the interview mode and the email template." bare>
   <Dialog
     title="Schedule interview"
     footer={<><Button variant="outline">Cancel</Button><Button>Schedule</Button></>}
@@ -30,14 +31,15 @@ Before you meet anyone, [make a scorecard](/hiring/setup/pipeline-and-scorecards
     <Field label="Interviewer"><Select value="Ngozi Obi, Tunde Bakare" /></Field>
     <Field label="Scorecard template"><Select value="Shop staff" /></Field>
     <Inline gap={18}><Radio label="Virtual" /><Radio checked label="Onsite" /><Radio label="Phone" /></Inline>
+    <Field label="Email template"><Select value="Interview invitation" /></Field>
   </Dialog>
 </Screen>
 
 <Callout type="note" title="Tell the candidate">
-  Write to them from the [**Messages** tab](/hiring/use/candidates#write-to-someone) on their page with the day, the time, the place and who they'll meet.
+  The candidate gets your [email template](/hiring/setup/email-and-offer-templates#emails-to-candidates) as soon as you book, with the day, the time and the place filled in. You'll find it in the **Messages** tab on their page. If you'd rather write it yourself, leave the template out and [write to them there](/hiring/use/candidates#write-to-someone).
 </Callout>
 
-To change the time, open the candidate's **Interview** tab and click **Reschedule**.
+To change the time, open the candidate's **Interview** tab and click **Reschedule**. Choose the email template again, and they get the new time too.
 
 ## Score it
 
