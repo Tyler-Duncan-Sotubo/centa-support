@@ -4,36 +4,39 @@ navTitle: "Offices and locations"
 summary: "Add your offices and pin them on the map, so people can only clock in where they work."
 section: "setup"
 order: 2
-updated: "2026-12-26"
+updated: "2026-12-28"
 video: "offices-and-where-people-can-clock-in"
 ---
 People can clock in within 100 metres of their own location, or of any of your offices. Each office needs its exact position on the map for this to work.
 
-Go to **People → Structure** and open **Offices**. Your company starts with one office, **Head Office**.
+Go to **People → Structure** and open **Offices**. Your company starts with one office, **Head Office**. It has no pin yet, so nobody can clock in there until you open it and place one.
 
 ## Add an office
 
 1. Click **Add office**.
-2. Under **Details**, enter the **Name**, choose the **Type** and enter the **Address**. City, state, country and postal code are optional.
-3. Under **Map position**, place the pin exactly on the building.
-4. Save.
+2. Under **Details**, enter the **Name** and choose the **Type**.
+3. In **Address**, start typing the building or street, then pick a match. It fills in the city, state, country and postal code, and puts the pin on the map.
+4. Under **Map position**, check that the pin is on the building. Drag it, or click the right spot on the map, to move it.
+5. Click **Add office** to save. An office can't be saved without a pin.
 
 <Screen
-  label="The New office form: name, type and address, and a map with the pin on the office and a 100-metre circle around it."
+  label="The New office form: name, type and address, and below them a map with the pin on the office and a 100-metre circle around it."
   path={["People", "Structure", "Offices"]}
   title="New office"
 >
-  <Columns template="1fr 1fr">
+  <Stack gap={16}>
     <Card title="Details">
       <Stack gap={12}>
-        <Field label="Name" required>
-          <Input value="Lekki Office" />
-        </Field>
-        <Field label="Type" required mark={1}>
-          <Select value="Office" />
-        </Field>
-        <Field label="Address" required>
-          <Input value="No 2 Lekki Phase 1" />
+        <Columns template="1fr 1fr">
+          <Field label="Name" required>
+            <Input value="Lekki Office" />
+          </Field>
+          <Field label="Type" required>
+            <Select value="Office" />
+          </Field>
+        </Columns>
+        <Field label="Address" required mark={1}>
+          <Input value="5 Admiralty Way, Lekki Phase 1" />
         </Field>
         <Columns template="1fr 1fr">
           <Field label="City">
@@ -48,8 +51,16 @@ Go to **People → Structure** and open **Offices**. Your company starts with on
     <Card title="Map position" description="Used to check people clock in from the right place.">
       <MapBox />
     </Card>
-  </Columns>
+  </Stack>
 </Screen>
+
+### If the address isn't found
+
+Type the address in full and keep it. Then place the pin yourself, in any of these ways:
+
+- Zoom in on the map and click the building.
+- At the office, click **Use my location**, then drag the pin onto the building if it's a little off.
+- In Google Maps on a computer, open the place, copy the link from the address bar and paste it into **Address**. Choose **Put the pin at**, then type the address.
 
 ## Office types
 
@@ -79,7 +90,9 @@ They can then clock in at their own location, at any office, and at up to two ex
 
 ## Things to know
 
-- **Pin the building, not the street.** The pin is the centre of the 100-metre circle. A pin placed a block away can block people inside the office.
+- **Pin the building, not the street.** The circle on the map shows the 100 metres around the pin. A pin placed a block away can block people inside the office.
+- **Changing the address doesn't move the pin** unless you pick a match. Check the pin after you edit an office.
+- **No pin** in the list of offices means nobody can clock in there yet.
 - **Inactive offices don't count.** People can't clock in at an office you've switched off.
 - **Head Office can't be deleted**, but you can rename it and move its pin.
 
