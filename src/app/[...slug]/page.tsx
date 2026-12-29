@@ -3,7 +3,8 @@ import { notFound } from "next/navigation";
 
 import { ArticleView } from "@/components/site/article-view";
 import { CollectionView } from "@/components/site/collection-view";
-import { getArticle, getCollection, getContent } from "@/lib/content";
+import { getArticle, getCollection, getContent, getVideo } from "@/lib/content";
+import { SHARE_PICTURE, SITE_NAME } from "@/lib/site";
 
 type Props = { params: Promise<{ slug: string[] }> };
 
@@ -41,15 +42,21 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       alternates: { canonical: `/${page.collection.slug}` },
     };
   }
+  const video = page.article.video ? getVideo(page.article.video) : null;
   return {
     title: page.article.title,
     description: page.article.summary,
     alternates: { canonical: page.article.href },
+    // Replaces the layout's openGraph whole, so the site name and picture are given again.
     openGraph: {
       type: "article",
+      siteName: SITE_NAME,
       title: page.article.title,
       description: page.article.summary,
       modifiedTime: page.article.updated,
+      images: [
+        video ? { url: video.cover, width: 1280, height: 720, alt: video.name } : SHARE_PICTURE,
+      ],
     },
   };
 }

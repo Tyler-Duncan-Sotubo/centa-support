@@ -2,9 +2,19 @@ export const SITE_URL = "https://support.centahr.com";
 export const SITE_NAME = "CentaHR Help Centre";
 export const APP_LOGIN_URL = "https://app.centahr.com/login";
 
-/** The Zendesk chat widget the site has always loaded. */
-export const ZENDESK_SNIPPET_URL =
-  "https://static.zdassets.com/ekr/snippet.js?key=03695948-5585-4b5b-8422-d595bbd18af7";
+/** Read by the CentaHR team. */
+export const SUPPORT_EMAIL = "support@centahr.com";
+
+/**
+ * The picture a shared link shows. Apps keep a picture by its address, so a
+ * redrawn one needs a new file name.
+ */
+export const SHARE_PICTURE = {
+  url: "/img/share-picture.jpg",
+  width: 1200,
+  height: 630,
+  alt: "CentaHR Help centre: short guides and videos",
+};
 
 /** Shown above the search on the home page. */
 export const POPULAR_GUIDES = [
