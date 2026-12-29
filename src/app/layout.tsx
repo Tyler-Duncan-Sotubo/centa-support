@@ -1,8 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import { Bricolage_Grotesque, Figtree } from "next/font/google";
-import Script from "next/script";
 
-import { SITE_NAME, SITE_URL, ZENDESK_SNIPPET_URL } from "@/lib/site";
+import { SITE_NAME, SITE_URL, SHARE_PICTURE } from "@/lib/site";
 
 import "./globals.css";
 
@@ -27,9 +26,10 @@ export const metadata: Metadata = {
   openGraph: {
     siteName: SITE_NAME,
     type: "website",
-    images: ["/img/social-card.jpg"],
+    images: [SHARE_PICTURE],
   },
-  twitter: { card: "summary_large_image", images: ["/img/social-card.jpg"] },
+  // The X card copies its title, description and picture from openGraph.
+  twitter: { card: "summary_large_image" },
   // Dark Reader leaves the pages alone; the app is light only.
   other: { "darkreader-lock": "true" },
 };
@@ -50,7 +50,6 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           Skip to content
         </a>
         {children}
-        <Script id="ze-snippet" src={ZENDESK_SNIPPET_URL} strategy="afterInteractive" />
       </body>
     </html>
   );

@@ -1,7 +1,6 @@
 import type { ReactNode } from "react";
-import Link from "next/link";
 
-import { ChatButton } from "./chat-button";
+import { ContactButton } from "./contact-button";
 import { SiteFooter } from "./parts";
 import { SearchBox } from "./search-box";
 import { SiteHeader } from "./site-header";
@@ -82,14 +81,10 @@ export function HelpBox({ card = false }: { card?: boolean }) {
           Still need help?
         </h2>
         <p className="mt-1 text-[15.5px] text-ink-2">
-          Chat with the CentaHR team, or{" "}
-          <Link href="/contact" className="font-semibold text-primary underline-offset-4 hover:underline">
-            see other ways to reach us
-          </Link>
-          .
+          Write to the CentaHR team, and we&apos;ll reply by email.
         </p>
       </div>
-      <ChatButton />
+      <ContactButton />
     </section>
   );
 }

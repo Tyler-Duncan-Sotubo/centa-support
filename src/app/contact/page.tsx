@@ -1,15 +1,17 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 
-import { ChatButton } from "@/components/site/chat-button";
+import { EmailButton } from "@/components/site/contact-button";
 import { PageColumns, PageShell } from "@/components/site/page-shell";
 import { Breadcrumbs } from "@/components/site/parts";
 import { CollectionsNav } from "@/components/site/rails";
 import { assertPaths } from "@/lib/content";
+import { SUPPORT_EMAIL } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Contact support",
   description: "How to reach the CentaHR team when a guide doesn't answer your question.",
+  alternates: { canonical: "/contact" },
 };
 
 export default async function ContactPage() {
@@ -26,10 +28,17 @@ export default async function ContactPage() {
             Contact support
           </h1>
           <p className="mt-3 text-[1.15rem] leading-relaxed text-ink-2">
-            The quickest way to reach the CentaHR team is the chat, from any page in this help centre.
+            Write to{" "}
+            <a
+              href={`mailto:${SUPPORT_EMAIL}`}
+              className="font-semibold text-primary underline-offset-4 hover:underline"
+            >
+              {SUPPORT_EMAIL}
+            </a>{" "}
+            and the CentaHR team will reply by email.
           </p>
           <div className="mt-6">
-            <ChatButton />
+            <EmailButton address={SUPPORT_EMAIL} />
           </div>
 
           <div className="article mt-9 border-t border-line-soft pt-8">

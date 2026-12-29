@@ -1,7 +1,8 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 
 import SetupSteps from "@/components/SetupSteps";
-import { ChatButton } from "@/components/site/chat-button";
+import { ContactButton } from "@/components/site/contact-button";
 import { ModuleIcon, SiteFooter } from "@/components/site/parts";
 import { SearchBox } from "@/components/site/search-box";
 import { SiteHeader } from "@/components/site/site-header";
@@ -10,6 +11,8 @@ import { POPULAR_GUIDES } from "@/lib/site";
 
 const secondaryButton =
   "inline-flex min-h-11 shrink-0 items-center rounded-xl border-[1.5px] border-line bg-white px-5 text-[15px] font-semibold text-ink transition-colors hover:border-ink-3 hover:bg-tint";
+
+export const metadata: Metadata = { alternates: { canonical: "/" } };
 
 export default async function HomePage() {
   const [collections, steps] = await Promise.all([getCollections(), getSetupSteps()]);
@@ -106,15 +109,10 @@ export default async function HomePage() {
                 Can&apos;t find what you need?
               </h2>
               <p className="mt-2 max-w-2xl text-[1.02rem] leading-relaxed text-ink-2">
-                Chat with the CentaHR team. Tell us your company name and what you were trying to do.
+                Write to the CentaHR team. Tell us your company name and what you were trying to do.
               </p>
             </div>
-            <div className="flex flex-wrap items-center gap-3">
-              <ChatButton />
-              <Link href="/contact" className={secondaryButton}>
-                Contact support
-              </Link>
-            </div>
+            <ContactButton />
           </div>
         </section>
       </main>
